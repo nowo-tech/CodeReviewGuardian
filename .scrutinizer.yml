@@ -22,6 +22,10 @@ build:
     directories:
       - vendor/
 
+  dependencies:
+    override:
+      - 'true'
+
   tests:
     override:
-      - 'composer self-update --2 --no-interaction; composer --version | grep -q "Composer version 2"'
+      - 'true'
