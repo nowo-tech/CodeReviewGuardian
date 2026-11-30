@@ -35,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - PHP 8.6 support in CI (stable, no allowed failures): `composer.json` allows PHP below 8.7 (was below 8.6) and a forward-compatibility workflow runs the suite on PHP 8.6.
+- CI: the forward-compatibility workflow also runs the suite on Symfony 8.2 (PHP 8.5), the stable 8.2 line (REQ-SF-002).
 
 ## [1.2.0] - 2026-10-21
 
