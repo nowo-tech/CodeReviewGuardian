@@ -1,7 +1,9 @@
 name: Forward compatibility
 
-# PHP 8.6 cell, kept apart from the main CI matrix until it is part of it (PHP 8.6.0 is released). Only the
-# dependencies' upper PHP bound is ignored (php+), never an extension requirement.
+# PHP 8.6 and Symfony 8.2 cells, kept apart from the main CI matrix until both are part of it.
+# - PHP 8.6 on the current Symfony: the nowo-tech packages this one requires may still cap PHP below 8.6 until their
+#   next releases, so only the dependencies' upper PHP bound is ignored (php+), never an extension requirement.
+# - Symfony 8.2 on PHP 8.5: the stable 8.2 line (8.2.0 is released).
 
 on:
   push:
@@ -18,13 +20,14 @@ permissions:
 
 jobs:
   forward:
-    name: Forward - PHP ${{ matrix.php }}
+    name: Forward - PHP ${{ matrix.php }} - Symfony ${{ matrix.symfony }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { php: '8.6', symfony: 'none' }
+          - { php: '8.6', symfony: '8.1' }
+          - { php: '8.5', symfony: '8.2' }
     steps:
       - uses: actions/checkout@v7
 
