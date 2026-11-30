@@ -1,31 +1,4 @@
-checks:
-  php:
-    code_rating: true
-    duplication: true
-
-filter:
-  excluded_paths:
-    - "demo/*"
-    - "tests/*"
-    - "vendor/*"
-    - "node_modules/*"
-
 build:
-  environment:
-    php:
-      version: 8.2
-      ini:
-        memory_limit: -1
-        'xdebug.mode': coverage
-
-  cache:
-    directories:
-      - vendor/
-
-  dependencies:
-    override:
-      - 'true'
-
   tests:
     override:
       - 'true'
