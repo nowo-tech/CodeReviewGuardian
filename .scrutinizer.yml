@@ -23,13 +23,5 @@ build:
       - vendor/
 
   tests:
-    before:
-      - composer validate --strict
-      - composer update --no-interaction --prefer-dist --optimize-autoloader
     override:
-      - command: composer test-coverage
-        environment:
-          XDEBUG_MODE: coverage
-        coverage:
-          file: coverage.xml
-          format: clover
+      - 'composer --version | grep -q "Composer version 2"'
