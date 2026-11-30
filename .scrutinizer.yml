@@ -24,4 +24,4 @@ build:
 
   tests:
     override:
-      - 'composer --version | grep -q "Composer version 2"'
+      - 'composer self-update --2 --no-interaction; composer --version | grep -q "Composer version 2"'
