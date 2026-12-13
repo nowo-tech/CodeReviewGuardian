@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Unreleased](#unreleased)
+- [To 1.2.1](#to-121)
 - [To 1.2.0](#to-120)
 - [To 1.1.10](#to-1110)
 - [To 1.1.9](#to-119)
@@ -32,6 +33,14 @@
 - [Getting Help](#getting-help)
 
 ## Unreleased
+
+## To 1.2.1
+
+From **1.2.0**:
+
+```bash
+composer update nowo-tech/code-review-guardian
+```
 
 ## To 1.2.0
 
