@@ -49,7 +49,7 @@ Composer **plugin** that installs **code review guardian** shell scripts and con
 ## Assumptions
 
 - The project uses Composer 2 and allows the plugin to run.
-- The review scripts run in a Git repository with a shell, and with a Git provider token that the project supplies (see [`docs/TOKEN_SETUP.md`](../../docs/TOKEN_SETUP.md)).
+- The review scripts run in a Git repository with a shell. A Git provider token is needed only to post the review as a comment (`--post-comment`, see [`docs/TOKEN_SETUP.md`](../../docs/TOKEN_SETUP.md)); a plain review needs none.
 - A configuration file that already exists belongs to the project and is not overwritten on install.
 
 ---
