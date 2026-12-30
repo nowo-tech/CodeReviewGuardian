@@ -69,7 +69,7 @@ See [`docs/TOKEN_SETUP.md`](docs/TOKEN_SETUP.md) for detailed step-by-step instr
 
 ## Requirements
 
-- PHP >= 8.1 (see `composer.json` for the exact range)
+- PHP >= 8.2 (see `composer.json` for the exact range)
 - Composer 2.x
 - Git
 
