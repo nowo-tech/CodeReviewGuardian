@@ -4,7 +4,8 @@
 **Status**: Active  
 
 **Package**: `nowo-tech/code-review-guardian`  
-**Code inventory**: [`code-inventory.md`](code-inventory.md)
+**Code inventory**: [`code-inventory.md`](code-inventory.md)  
+**Integrator specification**: [`docs/SPEC-DRIVEN-DEVELOPMENT.md`](../../docs/SPEC-DRIVEN-DEVELOPMENT.md) (integrator docs: [installation](../../docs/INSTALLATION.md), [configuration](../../docs/CONFIGURATION.md), [usage](../../docs/USAGE.md))
 
 ---
 
@@ -36,6 +37,20 @@ Composer **plugin** that installs **code review guardian** shell scripts and con
 ### Shipped scripts (documented, outside `src/` inventory)
 
 - Review orchestration via `bin/main.sh`, `bin/review.sh`, `bin/comments.sh` (integrator-facing; not counted in Spec Kit `src/` inventory per REQ-SPECKIT-001).
+
+---
+
+## Key entities
+
+- **`Plugin`**: the Composer plugin that installs, updates and removes the files in the project root and under `docs/`.
+- **`FrameworkDetector`**: picks the framework from the project `composer.json` (generic when none matches).
+- **Installed files**: `code-review-guardian.sh`, `code-review-guardian.yaml` (from `config/symfony/`, `config/laravel/` or `config/generic/`), `docs/AGENTS.md` and `docs/GGA.md`.
+
+## Assumptions
+
+- The project uses Composer 2 and allows the plugin to run.
+- The review scripts run in a Git repository with a shell, and with a Git provider token that the project supplies (see [`docs/TOKEN_SETUP.md`](../../docs/TOKEN_SETUP.md)).
+- A configuration file that already exists belongs to the project and is not overwritten on install.
 
 ---
 
